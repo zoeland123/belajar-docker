@@ -5,5 +5,5 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - /var/jenkins_home/workspace/belajar-pipline/html:/usr/share/nginx/html
+      - ./html:/usr/share/nginx/html
     restart: unless-stopped
